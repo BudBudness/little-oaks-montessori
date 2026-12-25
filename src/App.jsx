@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 const PHONE_DISPLAY = '+256 762 023393';
 const PHONE_LINK = '+256762023393';
-const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Little+Oaks+Montessori+Nyamitanga+Mbarara+Uganda';
+const MAPS_URL = 'https://maps.app.goo.gl/z31oFN3xxN6HTwVF6';
 
 const navItems = [
   ['Our approach', '#approach'],
@@ -42,9 +42,9 @@ function Header() {
 
   return (
     <header className="site-header">
-      <a className="brand" href="#top" aria-label="Little Oaks Montessori home" onClick={() => setMenuOpen(false)}>
+      <a className="brand" href="#top" aria-label="Little-Oaks Montessori Kindergarten and Day Care Centre home" onClick={() => setMenuOpen(false)}>
         <LeafMark />
-        <span className="brand-copy"><strong>Little Oaks</strong><small>MONTESSORI</small></span>
+        <span className="brand-copy"><strong>Little-Oaks</strong><small>MONTESSORI</small></span>
       </a>
       <button className="menu-toggle" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
         <MenuIcon open={menuOpen} />
@@ -61,9 +61,9 @@ function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-copy">
-        <p className="eyebrow"><span /> EARLY YEARS · AGES 2–6 · MBARARA</p>
+        <p className="eyebrow"><span /> NURSERY SCHOOL · AGES 2–6 · MBARARA</p>
         <h1>Small beginnings.<br /><em>Bright possibilities.</em></h1>
-        <p className="hero-intro">A thoughtful Montessori beginning where young children are encouraged to explore, discover and grow at their own pace.</p>
+        <p className="hero-intro">A nursery school and day care centre in Nyamitanga, Mbarara, serving children aged 2–6.</p>
         <div className="hero-actions">
           <a className="button button--primary" href="#approach">Discover Little Oaks <ArrowIcon /></a>
           <a className="text-link" href="#contact">Come and meet us</a>
@@ -123,22 +123,15 @@ function Approach() {
 
 function Learning() {
   const programmes = [
-    { title: 'Daycare', text: 'A caring early-years setting for young children, with attention to their wellbeing, growth and everyday learning.' },
-    { title: 'Nursery', text: 'A nurturing start to learning through guided play, exploration, communication and practical experiences.' },
-    { title: 'Kindergarten', text: 'A foundation for the next stage, building confidence, curiosity and readiness for primary school.' }
-  ];
-  const areas = [
-    { icon: '⌘', title: 'Early literacy & numeracy', text: 'Building early language, communication, number awareness and thinking skills.' },
-    { icon: '✿', title: 'Creative arts & crafts', text: 'Making, imagining and expressing ideas through creative activities.' },
-    { icon: '♫', title: 'Music, movement & stories', text: 'Enjoying rhythm, movement and storytelling while developing expression and confidence.' },
-    { icon: '◌', title: 'Play & social development', text: 'Indoor and outdoor play that supports cooperation, physical development and social-emotional growth.' }
+    { title: 'Nursery school', text: 'Early-years education for children aged 2–6.' },
+    { title: 'Day care', text: 'Day care services for young children.' }
   ];
   return (
     <section className="section learning" id="learning">
       <div className="section-shell">
         <div className="learning-heading">
           <SectionIntro kicker="PROGRAMMES & EXPERIENCES" title={<>A strong start.<br /><em>A love of learning.</em></>}>
-            Little Oaks offers daycare, nursery and kindergarten for children aged 2–6, with Montessori-inspired learning, guided play and practical hands-on experiences.
+            Little-Oaks Montessori Kindergarten and Day Care Centre serves children aged 2–6 in Nyamitanga, Mbarara.
           </SectionIntro>
           <div className="age-stamp"><span>OUR EARLY YEARS</span><strong>2–6</strong><small>YEARS</small></div>
         </div>
@@ -149,20 +142,7 @@ function Learning() {
             </article>
           ))}
         </div>
-        <div className="experiences-heading">
-          <p className="eyebrow">WHAT CHILDREN EXPERIENCE</p>
-          <h3>Learning through <em>everyday discovery.</em></h3>
-        </div>
-        <div className="learning-grid">
-          {areas.map((area, index) => (
-            <article className="learning-card" key={area.title}>
-              <span className="learning-icon">{area.icon}</span>
-              <span className="learning-index">0{index + 1}</span>
-              <h3>{area.title}</h3><p>{area.text}</p>
-            </article>
-          ))}
-        </div>
-        <p className="learning-footnote">Our approach supports each child's intellectual, social, emotional, physical and creative development.</p>
+        <p className="learning-footnote">For current details about the school, facilities and services, contact the school directly or view its Google Business Profile.</p>
       </div>
     </section>
   );
@@ -182,8 +162,8 @@ function Environment() {
         </div>
       </div>
       <div className="section-shell gallery-note">
-        <div className="gallery-placeholder"><span>✳</span><strong>Little Oaks in pictures</strong><small>School photographs will be added here.</small></div>
-        <p>We are preparing an approved photo gallery so families can see the school and its learning experiences.</p>
+        <div className="gallery-placeholder"><span>✳</span><strong>See Little-Oaks on Google Maps</strong><small>View the school's published photographs and location.</small></div>
+        <p>Explore the school's published photographs, location and latest business information on its Google Business Profile.</p>
       </div>
     </section>
   );
@@ -242,8 +222,8 @@ function Contact() {
 function Footer() {
   return (
     <footer className="site-footer">
-      <a className="brand brand--footer" href="#top"><LeafMark small /><span className="brand-copy"><strong>Little Oaks</strong><small>MONTESSORI</small></span></a>
-      <p>Growing curious minds, one little step at a time.</p>
+      <a className="brand brand--footer" href="#top"><LeafMark small /><span className="brand-copy"><strong>Little-Oaks</strong><small>MONTESSORI</small></span></a>
+      <p>Kindergarten and day care in Nyamitanga, Mbarara.</p>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} Little Oaks Montessori</span><a href="#top">Back to top ↑</a><span>Nyamitanga · Mbarara · Uganda</span></div>
     </footer>
   );
