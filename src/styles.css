@@ -223,3 +223,35 @@ h1 em, h2 em { color: #84966f; font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+.programme-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 48px; }
+.programme-card { background: #f8f8f2; padding: 25px 25px 29px; border-top: 2px solid #b6c8a8; min-height: 185px; }
+.programme-card > span { color: #a2ad98; font-size: 9px; }
+.programme-card h3 { font-family: var(--serif); color: var(--forest); font-size: 24px; font-weight: 500; margin: 23px 0 9px; }
+.programme-card p { color: #788278; font-size: 11px; line-height: 1.85; margin: 0; }
+.experiences-heading { margin-top: 55px; }
+.experiences-heading .eyebrow { margin-bottom: 12px; }
+.experiences-heading h3 { color: var(--forest); font-family: var(--serif); font-size: 28px; font-weight: 500; margin: 0; }
+.experiences-heading h3 em { color: #84966f; }
+.environment-section { background: var(--paper); }
+.environment-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: end; }
+.environment-layout h2 { font-family: var(--serif); font-size: clamp(38px, 4.6vw, 56px); line-height: 1.1; font-weight: 500; letter-spacing: -1.6px; margin: 0; color: var(--forest-dark); }
+.environment-layout h2 em { color: #84966f; }
+.environment-copy p { color: #788278; font-size: 12px; line-height: 1.9; margin: 0 0 20px; }
+.environment-copy .text-link { display: inline-flex; align-items: center; gap: 10px; }
+.environment-copy .text-link svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+.gallery-note { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: center; margin-top: 52px; }
+.gallery-placeholder { min-height: 160px; border: 1px dashed #bdc9b3; background: #f4f5ee; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; color: #829275; }
+.gallery-placeholder span { font-size: 24px; color: #c6a365; }
+.gallery-placeholder strong { font-family: var(--serif); font-size: 19px; font-weight: 500; color: var(--forest); }
+.gallery-placeholder small { font-size: 9px; color: #8b9787; }
+.gallery-note > p { font-size: 11px; line-height: 1.8; color: #899287; }
+@media (max-width: 680px) {
+  .programme-grid { grid-template-columns: 1fr; gap: 9px; margin-top: 32px; }
+  .programme-card { min-height: 0; padding: 20px 21px 23px; }
+  .programme-card h3 { margin: 15px 0 7px; }
+  .experiences-heading { margin-top: 38px; }
+  .experiences-heading h3 { font-size: 25px; }
+  .environment-layout, .gallery-note { grid-template-columns: 1fr; gap: 23px; }
+  .gallery-note { margin-top: 35px; }
+}
