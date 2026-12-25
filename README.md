@@ -5,7 +5,7 @@ Public-facing school website for Little Oaks Montessori in Nyamitanga, Mbarara, 
 ## Scope
 
 - School identity and Montessori approach
-- Early-years learning information for ages 2–6
+- Early-years learning information for ages 1–6
 - Parent and guardian information
 - Contact details and directions
 - Installable, mobile-first Progressive Web App
