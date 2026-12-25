@@ -47,9 +47,9 @@ function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-copy">
-        <Eyebrow>NURSERY SCHOOL · AGES 2–6 · MBARARA</Eyebrow>
+        <Eyebrow>NURSERY SCHOOL · AGES 1–6 · MBARARA</Eyebrow>
         <h1>Nurture.<br /><em>Explore.</em><br />Grow.</h1>
-        <p className="hero-intro">A Montessori kindergarten and day care centre in Nyamitanga, Mbarara, welcoming children aged 2–6.</p>
+        <p className="hero-intro">A Montessori kindergarten and day care centre in Nyamitanga, Mbarara, welcoming children aged 1–6.</p>
         <div className="hero-actions">
           <a className="button button--primary" href="#contact">Contact the school <Arrow /></a>
           <a className="text-link" href={MAPS_URL} target="_blank" rel="noreferrer">Explore our school profile ↗</a>
@@ -67,7 +67,7 @@ function Hero() {
         <span className="feature-side-note">ROOTED IN CARE · OPEN TO DISCOVERY</span>
         <span className="feature-bottom-note">NYAMITANGA, UGANDA</span>
       </div>
-      <div className="hero-bottom"><span>NYAMITANGA, MBARARA</span><span>EARLY YEARS · AGES 2–6</span></div>
+      <div className="hero-bottom"><span>NYAMITANGA, MBARARA</span><span>EARLY YEARS · AGES 1–6</span></div>
     </section>
   );
 }
@@ -83,7 +83,7 @@ function School() {
       <div className="section-shell">
         <div className="section-heading">
           <div><Eyebrow>WELCOME TO LITTLE OAKS</Eyebrow><h2>Little beginnings.<br /><em>Bright possibilities.</em></h2></div>
-          <p>Little-Oaks Montessori Kindergarten and Day Care Centre is a nursery school in Nyamitanga, Mbarara, serving children aged 2–6.</p>
+          <p>Little-Oaks Montessori Kindergarten and Day Care Centre is a nursery school in Nyamitanga, Mbarara, serving children aged 1–6.</p>
         </div>
         <div className="values-grid">
           {values.map(item => <article className="value-card" key={item.number}><span>{item.number}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}
@@ -98,7 +98,7 @@ function Learning() {
     <section className="section learning-section" id="learning">
       <div className="section-shell">
         <Eyebrow>OUR SCHOOL</Eyebrow>
-        <div className="learning-heading"><h2>Early years,<br /><em>full of possibility.</em></h2><div className="age-mark"><span>AGES</span><strong>2–6</strong><span>YEARS</span></div></div>
+        <div className="learning-heading"><h2>Early years,<br /><em>full of possibility.</em></h2><div className="age-mark"><span>AGES</span><strong>1–6</strong><span>YEARS</span></div></div>
         <div className="programme-grid">
           <article className="programme-card"><span className="programme-index">01 / LEARNING</span><h3>Nursery school</h3><p>Early-years education in a Montessori kindergarten setting.</p></article>
           <article className="programme-card"><span className="programme-index">02 / CARE</span><h3>Day care</h3><p>Day care for young children, with details available directly from the school.</p></article>
@@ -163,7 +163,7 @@ function Contact() {
         <div className="contact-details">
           <div className="contact-item"><span>01</span><div><small>FIND US</small><strong>Nyamitanga, Mbarara</strong><p>Along Isingiro Road, Mbarara, Uganda</p><a href={MAPS_URL} target="_blank" rel="noreferrer">Get directions ↗</a></div></div>
           <div className="contact-item"><span>02</span><div><small>CALL OR MESSAGE</small><strong>{PHONE_DISPLAY}</strong><p>Speak with the school directly.</p><a href={`tel:${PHONE_LINK}`}>Call now ↗</a></div></div>
-          <div className="contact-item"><span>03</span><div><small>WEEKDAY HOURS</small><strong>09:00–17:00</strong><p>Monday to Friday.</p></div></div>
+          <div className="contact-item"><span>03</span><div><small>WEEKDAY HOURS</small><strong>08:00–17:00</strong><p>Monday to Friday.</p></div></div>
           <p className="admissions-note">Admissions are conducted physically at the school.</p>
         </div>
       </div>
