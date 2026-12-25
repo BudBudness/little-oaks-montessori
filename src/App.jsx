@@ -163,7 +163,7 @@ function Contact() {
         <div className="contact-details">
           <div className="contact-item"><span>01</span><div><small>FIND US</small><strong>Nyamitanga, Mbarara</strong><p>Along Isingiro Road, Mbarara, Uganda</p><a href={MAPS_URL} target="_blank" rel="noreferrer">Get directions ↗</a></div></div>
           <div className="contact-item"><span>02</span><div><small>CALL OR MESSAGE</small><strong>{PHONE_DISPLAY}</strong><p>Speak with the school directly.</p><a href={`tel:${PHONE_LINK}`}>Call now ↗</a></div></div>
-          <div className="contact-item"><span>03</span><div><small>WEEKDAY HOURS</small><strong>08:00–17:00</strong><p>Monday to Friday.</p></div></div>
+          <div className="contact-item"><span>03</span><div><small>WEEKDAY HOURS</small><strong>09:00–17:00</strong><p>Monday to Friday.</p></div></div>
           <p className="admissions-note">Admissions are conducted physically at the school.</p>
         </div>
       </div>
