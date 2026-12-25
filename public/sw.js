@@ -1,5 +1,6 @@
 const CACHE_NAME = 'little-oaks-shell-v1';
-const APP_SHELL = ['/'];
+const APP_ROOT = new URL('./', self.registration.scope).pathname;
+const APP_SHELL = [APP_ROOT];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -26,10 +27,10 @@ self.addEventListener('fetch', (event) => {
       fetch(request)
         .then((response) => {
           const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('/', copy));
+          caches.open(CACHE_NAME).then((cache) => cache.put(APP_ROOT, copy));
           return response;
         })
-        .catch(() => caches.match('/'))
+        .catch(() => caches.match(APP_ROOT))
     );
     return;
   }
