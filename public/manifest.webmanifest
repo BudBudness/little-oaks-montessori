@@ -1,18 +1,18 @@
 {
-  "id": "/",
+  "id": "/little-oaks-montessori/",
   "name": "Little Oaks Montessori",
   "short_name": "Little Oaks",
   "description": "Little Oaks Montessori early-years school in Nyamitanga, Mbarara, Uganda.",
   "lang": "en-UG",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/little-oaks-montessori/",
+  "scope": "/little-oaks-montessori/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#f8f7f0",
   "theme_color": "#244c3b",
   "icons": [
     {
-      "src": "/icons/oak-mark.svg",
+      "src": "/little-oaks-montessori/icons/oak-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
