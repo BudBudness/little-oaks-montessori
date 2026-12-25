@@ -8,8 +8,8 @@
   "scope": "/little-oaks-montessori/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#f8f7f0",
-  "theme_color": "#244c3b",
+  "background_color": "#FAF8F1",
+  "theme_color": "#0F5227",
   "icons": [
     {
       "src": "/little-oaks-montessori/icons/oak-mark.svg",
