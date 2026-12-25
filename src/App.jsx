@@ -120,21 +120,38 @@ function Approach() {
   );
 }
 
+
 function Learning() {
+  const programmes = [
+    { title: 'Daycare', text: 'A caring early-years setting for young children, with attention to their wellbeing, growth and everyday learning.' },
+    { title: 'Nursery', text: 'A nurturing start to learning through guided play, exploration, communication and practical experiences.' },
+    { title: 'Kindergarten', text: 'A foundation for the next stage, building confidence, curiosity and readiness for primary school.' }
+  ];
   const areas = [
-    { icon: '⌘', title: 'Practical discovery', text: 'Hands-on experiences that invite children to try, practise and do things for themselves.' },
-    { icon: '◌', title: 'Language & expression', text: 'Opportunities to listen, communicate, share ideas and build a love of words.' },
-    { icon: '＋', title: 'Early mathematics', text: 'Exploring patterns, quantities, shapes and relationships through concrete experiences.' },
-    { icon: '✿', title: 'Creative exploration', text: 'Space for imagination, art, music, movement and expressing individual ideas.' }
+    { icon: '⌘', title: 'Early literacy & numeracy', text: 'Building early language, communication, number awareness and thinking skills.' },
+    { icon: '✿', title: 'Creative arts & crafts', text: 'Making, imagining and expressing ideas through creative activities.' },
+    { icon: '♫', title: 'Music, movement & stories', text: 'Enjoying rhythm, movement and storytelling while developing expression and confidence.' },
+    { icon: '◌', title: 'Play & social development', text: 'Indoor and outdoor play that supports cooperation, physical development and social-emotional growth.' }
   ];
   return (
     <section className="section learning" id="learning">
       <div className="section-shell">
         <div className="learning-heading">
-          <SectionIntro kicker="LEARNING THROUGH EXPERIENCE" title={<>Room to explore.<br /><em>Freedom to flourish.</em></>}>
-            Early learning is about more than memorising facts. It is about developing the confidence and foundations to keep learning.
+          <SectionIntro kicker="PROGRAMMES & EXPERIENCES" title={<>A strong start.<br /><em>A love of learning.</em></>}>
+            Little Oaks offers daycare, nursery and kindergarten for children aged 2–6, with Montessori-inspired learning, guided play and practical hands-on experiences.
           </SectionIntro>
           <div className="age-stamp"><span>OUR EARLY YEARS</span><strong>2–6</strong><small>YEARS</small></div>
+        </div>
+        <div className="programme-grid">
+          {programmes.map((programme, index) => (
+            <article className="programme-card" key={programme.title}>
+              <span>0{index + 1}</span><h3>{programme.title}</h3><p>{programme.text}</p>
+            </article>
+          ))}
+        </div>
+        <div className="experiences-heading">
+          <p className="eyebrow">WHAT CHILDREN EXPERIENCE</p>
+          <h3>Learning through <em>everyday discovery.</em></h3>
         </div>
         <div className="learning-grid">
           {areas.map((area, index) => (
@@ -145,7 +162,28 @@ function Learning() {
             </article>
           ))}
         </div>
-        <p className="learning-footnote">Learning experiences are shaped around the needs and development of young children.</p>
+        <p className="learning-footnote">Our approach supports each child's intellectual, social, emotional, physical and creative development.</p>
+      </div>
+    </section>
+  );
+}
+
+function Environment() {
+  return (
+    <section className="section environment-section" id="environment">
+      <div className="section-shell environment-layout">
+        <div>
+          <p className="eyebrow">THE LITTLE OAKS ENVIRONMENT</p>
+          <h2>A school is best<br /><em>experienced in person.</em></h2>
+        </div>
+        <div className="environment-copy">
+          <p>Come and see the learning environment, ask about the children's activities and speak with the school team. A visit is the best way to get a feel for Little Oaks and understand how the programmes work.</p>
+          <a className="text-link" href="#contact">Arrange a school visit <ArrowIcon /></a>
+        </div>
+      </div>
+      <div className="section-shell gallery-note">
+        <div className="gallery-placeholder"><span>✳</span><strong>Little Oaks in pictures</strong><small>School photographs will be added here.</small></div>
+        <p>We are preparing an approved photo gallery so families can see the school and its learning experiences.</p>
       </div>
     </section>
   );
@@ -193,6 +231,7 @@ function Contact() {
         <div className="contact-details">
           <div className="contact-detail"><span className="detail-icon">⌖</span><div><small>FIND US</small><strong>Nyamitanga, Mbarara</strong><p>Along Isingiro Road, Mbarara, Uganda</p><a href={MAPS_URL} target="_blank" rel="noreferrer">Get directions ↗</a></div></div>
           <div className="contact-detail"><span className="detail-icon">☎</span><div><small>CALL OR MESSAGE</small><strong>{PHONE_DISPLAY}</strong><p>Speak with the school directly.</p><a href={`tel:${PHONE_LINK}`}>Call now ↗</a></div></div>
+          <div className="contact-detail"><span className="detail-icon">◷</span><div><small>WEEKDAY HOURS</small><strong>08:00 – 17:00</strong><p>Monday to Friday.</p></div></div>
           <div className="visit-note"><span>✳</span><p><strong>Admissions take place at the school.</strong><br />Please visit us in person to make an admissions enquiry.</p></div>
         </div>
       </div>
@@ -219,6 +258,7 @@ export default function App() {
         <Hero />
         <Approach />
         <Learning />
+        <Environment />
         <ParentInfo />
         <Contact />
       </main>
